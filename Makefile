@@ -16,3 +16,7 @@ docker:
 	docker load < result
 	rm result
 	docker run --rm -it $(PKG)
+
+
+.PHONY: db
+db: ; @cat -- README.md
